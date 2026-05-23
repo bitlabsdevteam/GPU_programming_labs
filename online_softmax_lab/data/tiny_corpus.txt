@@ -1,0 +1,10 @@
+Online softmax lets attention process scores as a stream instead of pretending every score must live in memory at once.
+GPT two style transformers train by predicting the next token from the previous context.
+During pre training the model sees token embeddings, positional embeddings, causal attention, residual connections, and feed forward layers.
+During inference the model first runs a prefill pass on the prompt and then decodes one token at a time.
+The key value cache stores past keys and values so the model does not recompute the whole prompt for every new token.
+When attention is split across two GPUs, each GPU can compute local online softmax statistics and merge them exactly.
+The running row maximum keeps the exponentials numerically stable.
+The running denominator keeps the softmax normalization exact across blocks.
+The running weighted value accumulator keeps the final attention output exact across blocks.
+This tiny corpus is only for educational smoke tests and for reading the code path from training to inference.

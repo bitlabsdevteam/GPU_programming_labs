@@ -1,0 +1,19 @@
+.DS_Store
+
+# Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+
+# Editor settings
+.idea/
+.vscode/
+
+# Generated run artifacts; keep the committed smoke checkpoint available
+outputs/*
+!outputs/smoke/
+!outputs/smoke/**

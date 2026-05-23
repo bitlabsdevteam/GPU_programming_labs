@@ -1,0 +1,11 @@
+{
+  "vocab_size": 109,
+  "block_size": 16,
+  "n_layer": 4,
+  "n_head": 4,
+  "n_embd": 128,
+  "dropout": 0.1,
+  "bias": true,
+  "attention_backend": "online",
+  "online_softmax_block_size": 32
+}
